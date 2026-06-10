@@ -1,0 +1,6 @@
+{
+  "name": "flowtrex.one",
+  "description": "An enterprise command center for agentic AI workflow automation and autonomous task orchestration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
